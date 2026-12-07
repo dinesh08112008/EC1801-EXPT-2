@@ -78,7 +78,8 @@ Y_NOT = A'
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 Output
 # OUTPUT
-<img width="1920" height="1080" alt="ex2" src="https://github.com/user-attachments/assets/9e494dd0-d115-49c4-a80b-09e9c7d9c5de" />
+<img width="1920" height="956" alt="ex2" src="https://github.com/user-attachments/assets/2422a5da-7644-4bf1-aa0a-0b17d8b406ce" />
+
 
 
  
